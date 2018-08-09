@@ -5,7 +5,7 @@ Examples of printing out a variables in Twig: {{ label }}
 Twig Variable Attributes
 <h2 class="{{ configuration.label_display }}" >
 Twig Attribute
-Function "{{attribute(configuration, 'status-foo') }}">
+##Function "{{attribute(configuration, 'status-foo') }}">
 Twig Global Variables 
 _self, _context, _charset
 Twig Setting Variables
